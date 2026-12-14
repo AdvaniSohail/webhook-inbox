@@ -1,0 +1,27 @@
+{
+  "profiles": {
+    "Demo": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:52001;http://localhost:52003"
+    },
+    "IIS Express": {
+      "launchBrowser": true,
+      "commandName": "IISExpress",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  },
+  "iisSettings": {
+    "windowsAuthentication": false,
+    "anonymousAuthentication": true,
+    "iisExpress": {
+      "sslPort": 44326,
+      "applicationUrl": "http://localhost:57768/"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+bin/
+obj/
+.env
+*.user
+.vs/
+.env.*
+!.env.example
+appsettings.Local.json
+*.mdf
+*.ldf
+*.db
+*.db-*

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Webhook Inbox</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="inbox.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><h1>Webhook Inbox</h1><p>Review authenticated event deliveries and see what still needs attention.</p></header>
+    <section class="panel" aria-label="Inbox access">
+      <form id="access">
+        <label>Operator key<input name="key" type="password" required autocomplete="off"></label>
+        <button type="submit">Open inbox</button>
+      </form>
+      <button id="lock" type="button" hidden>Lock inbox</button>
+      <p id="info" role="status"></p>
+    </section>
+    <section class="panel" id="inbox" aria-label="Delivery receipts" hidden>
+      <div class="toolbar">
+        <div><h2>Delivery receipts</h2><p id="count"></p></div>
+        <label>Review status<select id="status"><option value="">All deliveries</option><option value="false">Awaiting review</option><option value="true">Reviewed</option></select></label>
+        <button id="refresh" type="button">Refresh</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Delivery</th><th scope="col">Event</th><th scope="col">Received</th><th scope="col">Status</th><th scope="col">Action</th></tr></thead>
+          <tbody id="receipts"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
